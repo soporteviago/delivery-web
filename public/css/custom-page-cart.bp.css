@@ -1,0 +1,73 @@
+@media screen and (min-width: 240px) {
+
+	/*STYLE ALL HEADER___________________________________*/
+	.carrito {
+		background-color: white;
+		padding: 35px 0;
+		width: 100%;
+		display: flex;
+		justify-content: center;
+		margin: 50px 0;
+		max-width: none;
+	}
+
+	h1 {
+		font-family: 'Nunito', sans-serif !important;
+		font-weight: 900;
+	}
+
+	.container {
+		max-width: 1800px;
+		width: 100%;
+	}
+
+	.container--flex {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+	}
+
+	.wrapper {
+		padding: 0 40px;
+	}
+
+	.ui.grid {
+		margin: 0;
+	}
+
+	.column {
+		width: 100%;
+	}
+
+	.carrito__info {
+		margin-bottom: 15px;
+	}
+
+	.carrito__lista-direcciones {
+		display: flex;
+		flex-wrap: wrap;
+		flex-direction: row;
+		justify-content: space-between;
+		margin-bottom: 25px;
+	}
+
+	.ui.grid+.grid {
+		margin: 10px 0;
+		max-width: 48%;
+		border: 1px solid silver;
+		border-radius: 10px;
+		padding: 5px 15px;
+	}
+
+	.ui.grid>.row {
+		padding: 5px 0;
+		display: flex;
+		align-items: center;
+	}
+}
+
+@media screen and (min-width: 1024px) {
+	.column {
+		width: 48%;
+	}
+}

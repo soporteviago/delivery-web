@@ -1,0 +1,182 @@
+@media screen and (min-width: 240px) {
+
+    /*STYLE ALL SLIDER___________________________________*/
+    .slider {
+        padding: 35px 0;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        max-width: none;
+        border-bottom: 1px solid silver;
+        background: linear-gradient(to right, #000000, #ae0000);
+    }
+
+    .container {
+        max-width: 1800px;
+        width: 100%;
+    }
+
+    .wrapper {
+        padding: 0 40px;
+    }
+
+    .slider__inner {
+        display: flex;
+        justify-content: space-between;
+        padding: 25px 0;
+    }
+
+    .slider__featured {
+        max-width: 480px;
+        color: white;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .slider__heading {
+        font-size: 6rem;
+        line-height: 1.2;
+        text-transform: uppercase;
+        font-weight: 700;
+        letter-spacing: 10px;
+        padding-bottom: 40px;
+    }
+
+    .slider__text {
+        font-size: 25px;
+        padding-bottom: 40px;
+    }
+
+    .slider__button-container {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 30px;
+        background: linear-gradient(45deg, transparent, rgb(59 156 21), rgb(69 187 22), rgb(59 156 21), transparent);
+        transition: all 0.2s linear;
+    }
+
+    .slider__button-container:hover {
+        border-radius: 50px;
+        transform: scale(1.05);
+        transition: all 0.2s linear;
+    }
+
+    .slider__link {
+        display: flex;
+        align-items: center;
+        height: 100%;
+        width: 100%;
+    }
+
+    .slider__button-text {
+        color: white;
+        text-transform: uppercase;
+        letter-spacing: 10px;
+        font-size: 1.6rem;
+        font-weight: 700;
+    }
+
+    .slider__content {
+        position: relative;
+        width: 1000px;
+        height: 720px;
+        max-width: 100%;
+        border: 4px solid white;
+        overflow: hidden;
+        transition: all 0.4s linear;
+    }
+
+    .slider__images {
+        display: flex;
+        position: relative;
+        width: fit-content;
+        height: 100%;
+        background-color: white;
+    }
+
+    .slider__image {
+        width: 1000px;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .slider__dots {
+        display: flex;
+        position: absolute;
+        bottom: 10px;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        z-index: 1;
+    }
+
+    .slider__nav {
+        display: flex;
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .slider__nav--left {
+        display: flex;
+        align-items: center;
+        background: linear-gradient(90deg, #0000008c, transparent);
+        transition: all 0.2s linear;
+    }
+
+    .slider__nav--left:hover {
+        background: linear-gradient(90deg, black, transparent);
+        transition: all 0.2s linear;
+    }
+
+    .slider__nav--right {
+        display: flex;
+        align-items: center;
+        background: linear-gradient(-90deg, #0000008c, transparent);
+        transition: all 0.2s linear;
+    }
+
+    .slider__nav--right:hover {
+        background: linear-gradient(-90deg, black, transparent);
+        transition: all 0.2s linear;
+    }
+
+    .slider__button {
+        width: 50px;
+        height: 50px;
+        border: none;
+        outline: none;
+        cursor: pointer;
+        background-color: transparent;
+        color: white;
+        opacity: 0.5;
+        box-shadow: 0 0 7px 7px #81818146;
+        transition: all 0.2s linear;
+    }
+
+    .slider__button:hover {
+        color: white;
+        opacity: 1;
+        transition: all 0.2s linear;
+    }
+
+    .slider__dots span {
+        width: 14px;
+        height: 14px;
+        border: 2px solid crimson;
+        border-radius: 50%;
+        margin: 0 5px;
+        cursor: pointer;
+        transition: all 0.2s linear;
+    }
+
+    .slider__dots span.clicked {
+        border-width: 7px;
+    }
+}

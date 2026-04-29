@@ -1,0 +1,169 @@
+
+
+/* Para el modal nueva ubicacion direccion.php */
+.ui.form ::placeholder {
+   color: #4d5051 !important;
+}
+
+#latbox,
+#lngbox {
+   display: none;
+}
+
+.flex.items-centered {
+   justify-content: center;
+   gap: .5rem;
+   align-items: center;
+}
+
+.items-centered .icon {
+   height: inherit !important;
+}
+
+.mt-mb {
+   margin-top: 1em;
+   margin-bottom: .5em;
+}
+
+.all-caps {
+   text-transform: uppercase;
+}
+
+#permisoMensaje {
+   background: white;
+   z-index: 99999999;
+}
+
+#permisoMensaje:empty {
+   display: none;
+}
+
+.absolute {
+   position: absolute !important;
+}
+
+.bottom-right {
+   bottom: var(--padding, 1rem) !important;
+   right: var(--padding, 1rem) !important;
+   background: white;
+}
+
+.top-right {
+   top: var(--padding, .5rem) !important;
+   right: var(--padding, .5rem) !important;
+}
+
+.ui.form .disabled.field,
+.ui.form .disabled.fields .field,
+.ui.form .field :disabled {
+   pointer-events: none;
+   opacity: .8 !important;
+   background: rgba(211, 211, 211, 0.5);
+   cursor: auto;
+}
+
+.text-center {
+   text-align: center;
+}
+
+
+.two.fields {
+   display: flex;
+   gap: .5rem;
+
+   width: 100% !important;
+   justify-content: center !important;
+   /* usar flex-end en desktop  */
+}
+
+.two.fields>* {
+   width: min(15rem, 100%) !important
+}
+
+
+@media screen and (min-width: 500px) {
+   .regionProvinciaDistrito {
+      --min-col-width: min(15rem, 100%);
+
+      display: grid !important;
+      grid-template-columns: repeat(auto-fill, minmax(var(--min-col-width), 1fr));
+      /* grid-template-columns: 1fr 1fr 1fr; */
+
+      /* grid-template-columns: auto auto auto; */
+      /* grid-auto-columns: auto; */
+      gap: 1rem;
+      max-width: 100%;
+   }
+}
+
+
+#map_container {
+   position: relative;
+   margin-bottom: 1em;
+   /* igual a .field */
+   border-radius: .5rem;
+   /* no? */
+   overflow: hidden;
+}
+
+#map_canvas {
+   height: 0;
+   overflow: hidden;
+   padding-bottom: min(20rem, 100%);
+   /* altura del map */
+   padding-top: 30px;
+   /* corta el map */
+   position: relative;
+}
+
+#map_canvas .centerMarker {
+   position: absolute;
+   /*url of the marker*/
+   background: url(http://maps.gstatic.com/mapfiles/markers2/marker.png) no-repeat;
+   /*center the marker*/
+   top: 50%;
+   left: 50%;
+   z-index: 1;
+   /*fix offset when needed*/
+   margin-left: -10px;
+   margin-top: -34px;
+   /*size of the image*/
+   height: 34px;
+   width: 20px;
+}
+
+
+/* el modal */
+.nuevaDireccion {
+   --padding: 1.5rem;
+   padding: var(--padding);
+}
+
+.modal .button {
+   margin: 0 !important;
+   padding: .8rem;
+}
+
+i.dropdown.icon {
+   top: 0 !important;
+}
+
+#btnObtenerDireccion {
+   background: #e59809;
+   color: white;
+}
+
+#btnObtenerDireccion:hover {
+   background: orange;
+   color: white;
+}
+
+#btnObtenerDireccion:focus {
+   box-shadow: .3em solid white;
+   color: white;
+}
+
+#direccionMensaje {
+   margin-left: .2rem;
+   margin-top: 1ex;
+}

@@ -1,0 +1,95 @@
+.listItems {
+   width: 100%;
+   background-color: #fff;
+   border-radius: 0.3rem;
+   margin-top: .3rem !important;
+   margin-bottom: .5rem !important;
+   display: flex;
+   justify-content: space-around;
+}
+.card {
+   width: 12rem !important;
+}
+
+.card .image {
+   width: 100%;
+   height: 10rem;
+}
+
+.card-title {
+   font-size: .9rem !important;
+   font-weight: bold;
+   line-height: 1.5rem;
+   display:flex;
+   align-content:center;
+}
+.card-subtitle {
+   font-size: 0.8rem !important;
+}
+
+.card .content {
+   padding: .5rem !important;
+}
+
+.card .extra {
+   padding-top: 0px !important;
+}
+
+
+
+
+
+.itemCard {
+   width: 12rem !important;
+   display: flex !important;
+   flex-direction: column;
+   align-items: center;
+   gap: .1rem;
+   margin:0.3rem;
+   background-color:#f8f8f8;
+   border-radius:5px;
+ }
+ 
+ .itemCard:hover{
+     border-radius:5px;
+     border:none !important;
+ }
+ 
+ 
+ .itemCard>* {
+   width: 11.5rem;
+   margin-inline: auto;
+   padding-bottom:10px;
+ }
+ 
+ 
+ .itemCard .image {
+   width: 12rem;
+   height: 12rem;
+ }
+
+@media (min-width: 640px) {
+    
+    .itemCard {
+        width: 13rem !important;
+        gap: .3rem;
+        margin: 0.7rem !important;
+        padding-bottom:5px !important;
+    }
+    .itemCard>* {
+        width: 12rem;
+    }
+    .itemCard .image {
+   width: 13rem;
+ }
+}
+
+@media screen and (min-width: 1024px) {
+   .listItems {
+       padding: 3rem;
+   }
+   .itemCard {
+        gap:.6rem;
+        margin: 1rem !important;
+    }
+}

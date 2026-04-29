@@ -1,0 +1,201 @@
+* {
+    box-sizing: border-box;
+}
+
+@media screen and (min-width: 240px) {
+
+    /*STYLE ALL HEADER___________________________________*/
+    .promo {
+        background-color: white;
+        padding: 35px 0;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin: 50px 0;
+        max-width: none;
+    }
+
+    h1 {
+        font-family: 'Nunito', sans-serif !important;
+        font-weight: 900;
+    }
+
+    .promo .container {
+        max-width: 1800px;
+        width: 100%;
+    }
+
+    .promo .wrapper {
+        padding: 0 20px;
+    }
+
+    .promo__header {
+        width: 100%;
+        padding: 25px 0;
+    }
+
+    .promo__heading {
+        letter-spacing: 15px;
+    }
+
+    .promo__heading h1 {
+        font-size: 1.8rem;
+        text-align: center;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+
+    .promo__heading--large {
+        display: none;
+    }
+
+    .promo__content {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .promo__item {
+        position: relative;
+        flex-basis: 100%;
+        max-width: 100%;
+        padding: 20px 30px;
+    }
+
+    .promo__item--1 {
+        margin-left: 0;
+    }
+
+    .promo__item--3 {
+        margin-right: 0;
+    }
+
+    .promo__tile {
+        position: relative;
+        overflow: hidden;
+        /*box-shadow: -5px 6px 10px 0px black;*/
+        border-radius: 10px;
+        transition: all 0.2s linear;
+    }
+
+    .promo__image {
+        width: 100%;
+        margin-bottom: -5px;
+        transition: all 0.2s linear;
+    }
+
+    .promo__button-container {
+        position: absolute;
+        bottom: 0;
+        top: -650px;
+        left: 0;
+        right: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s linear;
+    }
+
+    .promo__tile:hover {
+        transform: scale(1.03);
+        transition: all 0.2s linear;
+    }
+
+    .promo__tile:hover .promo__button-container {
+        top: 0;
+        transition: all 0.2s linear;
+    }
+
+    .promo__tile:hover .promo__image {
+        opacity: 0.7;
+        transition: all 0.2s linear;
+    }
+
+    .promo__link {
+        cursor: pointer;
+        display: flex;
+        color: white;
+        justify-content: center;
+        transition: all 0.2s linear;
+    }
+
+    .promo__link:hover {
+        color: white;
+        transform: scale(1.08);
+        transition: all 0.2s linear;
+    }
+
+    .promo__button {
+        width: 100px;
+        max-width: 100px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 6px 0;
+        border-radius: 10px;
+        background-color: #ae0000a1;
+        box-shadow: -2px 4px 8px black;
+        transition: all 0.2s linear;
+    }
+
+    .promo__button:hover {
+        background-color: #ae0000d7;
+        transition: all 0.2s linear;
+    }
+}
+
+@media screen and (min-width: 480px) {
+    .promo__heading h1 {
+        font-size: 2rem;
+    }
+
+    .promo__item {
+        padding: 20px 50px;
+    }
+}
+
+@media screen and (min-width: 570px) {
+    .promo__heading h1 {
+        font-size: 2.4rem;
+    }
+
+    .promo__heading--small {
+        display: none;
+    }
+
+    .promo__heading--large {
+        display: block;
+    }
+}
+
+@media screen and (min-width: 640px) {
+    .promo .wrapper {
+        padding: 0 40px;
+    }
+}
+
+@media screen and (min-width: 760px) {
+    .promo__content {
+        justify-content: space-between;
+    }
+
+    .promo__item {
+        flex-basis: 33%;
+        max-width: 33%;
+        padding: 10px;
+    }
+
+    .promo__heading h1 {
+        font-size: 3.39rem;
+    }
+
+    .promo__item--1 {
+        margin-left: -10px;
+    }
+
+    .promo__item--3 {
+        margin-right: -10px;
+    }
+}

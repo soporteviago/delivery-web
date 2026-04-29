@@ -1,0 +1,442 @@
+[22-Sep-2022 14:33:58 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 2
+[22-Sep-2022 14:33:58 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 2
+[22-Sep-2022 14:33:58 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 3
+[22-Sep-2022 14:34:11 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 2
+[22-Sep-2022 14:34:11 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 2
+[22-Sep-2022 14:34:11 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 3
+[22-Sep-2022 14:39:25 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 2
+[22-Sep-2022 14:39:25 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 2
+[22-Sep-2022 14:39:25 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 3
+[22-Sep-2022 14:39:29 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:39:29 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:39:29 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 14:39:43 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:39:43 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:39:43 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 14:46:15 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:46:15 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:46:15 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 14:48:49 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:48:49 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:48:49 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 14:48:57 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:48:57 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:48:57 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 14:53:28 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:53:28 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:53:28 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 14:55:08 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:55:08 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:55:08 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 14:58:05 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:58:05 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:58:05 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 14:58:58 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:58:58 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 14:58:58 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 15:00:09 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 15:00:09 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 15:00:09 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 15:00:17 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 15:00:17 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 15:00:17 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 15:03:37 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 15:03:37 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 15:03:37 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 15:05:00 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 2
+[22-Sep-2022 15:05:00 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 2
+[22-Sep-2022 15:05:00 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 3
+[22-Sep-2022 15:05:51 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 2
+[22-Sep-2022 15:05:51 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 2
+[22-Sep-2022 15:05:51 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 3
+[22-Sep-2022 15:09:00 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:10:03 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:14:34 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:15:24 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:17:08 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:18:02 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:18:32 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:21:30 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 15:21:30 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 15:21:30 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 15:24:36 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 15:24:36 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 2
+[22-Sep-2022 15:24:36 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 3
+[22-Sep-2022 15:25:39 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:29:59 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:29:59 UTC] PHP Fatal error:  Uncaught TypeError: date_format(): Argument #1 ($object) must be of type DateTimeInterface, string given in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php:57
+Stack trace:
+#0 /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php(57): date_format()
+#1 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 57
+[22-Sep-2022 15:31:24 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:33:42 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:38:30 UTC] PHP Parse error:  syntax error, unexpected token "." in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 93
+[22-Sep-2022 15:39:04 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:40:05 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:42:09 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:42:24 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:42:38 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:43:58 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:44:38 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:44:54 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:45:17 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:45:31 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:45:47 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 2
+[22-Sep-2022 15:45:47 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 2
+[22-Sep-2022 15:45:47 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 3
+[22-Sep-2022 15:46:27 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:46:27 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:51:19 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:51:21 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:55:49 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:55:50 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:56:12 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:56:12 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:58:59 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 15:59:00 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:00:07 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:00:07 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:01:42 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:01:43 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:01:47 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:01:47 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:04:43 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:04:44 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:06:43 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:06:43 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:06:45 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_notificar_pedidos.php on line 2
+[22-Sep-2022 16:06:45 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_notificar_pedidos.php on line 2
+[22-Sep-2022 16:06:45 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_notificar_pedidos.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_notificar_pedidos.php on line 3
+[22-Sep-2022 16:19:40 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_notificar_pedidos.php on line 2
+[22-Sep-2022 16:19:40 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_notificar_pedidos.php on line 2
+[22-Sep-2022 16:19:40 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_notificar_pedidos.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_notificar_pedidos.php on line 3
+[22-Sep-2022 16:19:53 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:34:31 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:35:17 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:35:56 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:38:48 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:44:54 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:46:01 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:47:21 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:48:49 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:49:37 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:50:46 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:53:48 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:54:22 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:55:40 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:56:08 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:56:42 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:57:16 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:57:30 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:57:37 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:57:54 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:58:12 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:58:25 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:58:32 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 16:58:57 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 17:04:48 UTC] PHP Warning:  include_once(../php_code/ajax.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/componentes/com_reclamo.php on line 2
+[22-Sep-2022 17:04:48 UTC] PHP Warning:  include_once(): Failed opening '../php_code/ajax.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/componentes/com_reclamo.php on line 2
+[22-Sep-2022 17:04:48 UTC] PHP Fatal error:  Uncaught Error: Class "NewAjax" not found in /home/aqupecom/public_html/administracion/componentes/com_reclamo.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/aqupecom/public_html/administracion/componentes/com_reclamo.php on line 3
+[22-Sep-2022 17:05:39 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 17:06:43 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 17:10:06 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 17:10:12 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 20:16:52 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 20:16:57 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 20:17:14 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 20:17:14 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 20:17:27 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[22-Sep-2022 20:17:54 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[07-Oct-2022 21:31:36 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[28-Oct-2022 22:22:25 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:05:38 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:28:44 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:28:58 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:29:24 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:29:36 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:29:39 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:29:49 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:30:19 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:30:22 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:30:24 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:30:26 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:30:28 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:30:30 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:30:32 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[29-Oct-2022 10:30:34 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[05-Dec-2022 17:00:03 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 158
+[05-Dec-2022 17:00:04 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 169
+[05-Dec-2022 17:00:04 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 170
+[05-Dec-2022 17:00:04 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_solicitud_repartidor.php on line 33
+[13-Dec-2022 14:52:17 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 459
+[13-Dec-2022 14:52:17 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 472
+[13-Dec-2022 14:52:17 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 473
+[13-Dec-2022 14:52:17 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_reclamo.php on line 33
+[13-Dec-2022 14:52:22 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 459
+[13-Dec-2022 14:52:22 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 472
+[13-Dec-2022 14:52:22 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 473
+[13-Dec-2022 14:52:22 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_reclamo.php on line 33
+[09-Jan-2023 22:59:58 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 134
+[09-Jan-2023 22:59:58 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 145
+[09-Jan-2023 22:59:58 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 146
+[09-Jan-2023 22:59:58 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_lista_repartidor.php on line 36
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica1.php on line 15
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica1.php on line 15
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 13
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 13
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 17
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 17
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 13
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 13
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 19
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 19
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 19
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 19
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 26
+[09-Jan-2023 23:00:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 26
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica1.php on line 15
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica1.php on line 15
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 13
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 13
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 17
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 17
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 19
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 19
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 26
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 26
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 13
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 13
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 19
+[09-Jan-2023 23:01:02 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 19
+[11-Jan-2023 16:14:05 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica1.php on line 15
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica1.php on line 15
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 13
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 13
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 17
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 17
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 19
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 19
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 26
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 26
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 13
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 13
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 19
+[11-Jan-2023 16:14:06 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 19
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 13
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 13
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 17
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 17
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica1.php on line 15
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica1.php on line 15
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 19
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 19
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 26
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 26
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 13
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 13
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 19
+[11-Jan-2023 16:14:09 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 19
+[12-Jan-2023 16:18:58 UTC] PHP Warning:  Undefined array key 0 in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[12-Jan-2023 16:18:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[12-Jan-2023 16:18:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[12-Jan-2023 16:18:59 UTC] PHP Warning:  Undefined array key 0 in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[12-Jan-2023 16:18:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[12-Jan-2023 16:18:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[14-Jan-2023 04:01:37 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 409
+[14-Jan-2023 04:01:38 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 419
+[14-Jan-2023 04:01:38 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/ajax.php on line 420
+[14-Jan-2023 04:01:38 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_contacto.php on line 33
+[14-Feb-2023 16:01:55 UTC] PHP Warning:  Undefined array key 0 in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[14-Feb-2023 16:01:55 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[14-Feb-2023 16:01:55 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[14-Feb-2023 16:01:55 UTC] PHP Warning:  Undefined array key 0 in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[14-Feb-2023 16:01:55 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[14-Feb-2023 16:01:55 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[29-May-2023 23:19:11 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[29-May-2023 23:19:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[29-May-2023 23:19:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[29-May-2023 23:19:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica1.php on line 15
+[29-May-2023 23:19:12 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica1.php on line 15
+[29-May-2023 23:19:12 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[29-May-2023 23:19:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[29-May-2023 23:19:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[29-May-2023 23:19:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 19
+[29-May-2023 23:19:12 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 19
+[29-May-2023 23:19:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 26
+[29-May-2023 23:19:12 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 26
+[29-May-2023 23:19:12 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[29-May-2023 23:19:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[29-May-2023 23:19:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[29-May-2023 23:19:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 13
+[29-May-2023 23:19:13 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 13
+[29-May-2023 23:19:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 19
+[29-May-2023 23:19:13 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 19
+[29-May-2023 23:19:13 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[29-May-2023 23:19:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[29-May-2023 23:19:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[29-May-2023 23:19:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 13
+[29-May-2023 23:19:13 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 13
+[29-May-2023 23:19:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 17
+[29-May-2023 23:19:13 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 17
+[30-May-2023 00:13:55 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica1.php on line 15
+[30-May-2023 00:13:56 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica1.php on line 15
+[30-May-2023 00:13:56 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 13
+[30-May-2023 00:13:56 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 13
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 17
+[30-May-2023 00:13:56 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica5.php on line 17
+[30-May-2023 00:13:56 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 19
+[30-May-2023 00:13:56 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 19
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 26
+[30-May-2023 00:13:56 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica3.php on line 26
+[30-May-2023 00:13:56 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 25
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 34
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/php_code/ajax_graphics.php on line 35
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 13
+[30-May-2023 00:13:56 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 13
+[30-May-2023 00:13:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 19
+[30-May-2023 00:13:56 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/aqupecom/public_html/administracion/componentes/com_estadistica8.php on line 19
+[15-Jun-2023 02:36:14 UTC] PHP Warning:  Undefined array key 0 in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[15-Jun-2023 02:36:14 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[15-Jun-2023 02:36:14 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[15-Jun-2023 02:36:14 UTC] PHP Warning:  Undefined array key 0 in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[15-Jun-2023 02:36:14 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[15-Jun-2023 02:36:14 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[15-Jun-2023 02:36:36 UTC] PHP Warning:  Undefined array key 0 in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[15-Jun-2023 02:36:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[15-Jun-2023 02:36:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[15-Jun-2023 02:36:36 UTC] PHP Warning:  Undefined array key 0 in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[15-Jun-2023 02:36:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[15-Jun-2023 02:36:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[16-Jun-2023 13:27:23 UTC] PHP Warning:  Undefined array key 0 in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[16-Jun-2023 13:27:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[16-Jun-2023 13:27:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 176
+[16-Jun-2023 13:27:23 UTC] PHP Warning:  Undefined array key 0 in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[16-Jun-2023 13:27:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188
+[16-Jun-2023 13:27:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/componentes/com_asignar_repartidor.php on line 188

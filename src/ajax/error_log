@@ -1,0 +1,78 @@
+[24-Apr-2023 15:00:11 UTC] PHP Fatal error:  Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/aqupecom/public_html/src/ajax/usuario.php:22
+Stack trace:
+#0 /home/aqupecom/public_html/src/ajax/usuario.php(22): json_decode()
+#1 {main}
+  thrown in /home/aqupecom/public_html/src/ajax/usuario.php on line 22
+[24-Apr-2023 15:00:14 UTC] PHP Fatal error:  Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/aqupecom/public_html/src/ajax/usuario.php:22
+Stack trace:
+#0 /home/aqupecom/public_html/src/ajax/usuario.php(22): json_decode()
+#1 {main}
+  thrown in /home/aqupecom/public_html/src/ajax/usuario.php on line 22
+[24-Apr-2023 15:00:35 UTC] PHP Fatal error:  Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/aqupecom/public_html/src/ajax/usuario.php:22
+Stack trace:
+#0 /home/aqupecom/public_html/src/ajax/usuario.php(22): json_decode()
+#1 {main}
+  thrown in /home/aqupecom/public_html/src/ajax/usuario.php on line 22
+[24-Apr-2023 15:00:35 UTC] PHP Fatal error:  Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/aqupecom/public_html/src/ajax/usuario.php:22
+Stack trace:
+#0 /home/aqupecom/public_html/src/ajax/usuario.php(22): json_decode()
+#1 {main}
+  thrown in /home/aqupecom/public_html/src/ajax/usuario.php on line 22
+[28-May-2023 23:04:24 UTC] PHP Fatal error:  Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/aqupecom/public_html/src/ajax/usuario.php:22
+Stack trace:
+#0 /home/aqupecom/public_html/src/ajax/usuario.php(22): json_decode()
+#1 {main}
+  thrown in /home/aqupecom/public_html/src/ajax/usuario.php on line 22
+[28-May-2023 23:34:09 UTC] PHP Fatal error:  Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/aqupecom/public_html/src/ajax/usuario.php:22
+Stack trace:
+#0 /home/aqupecom/public_html/src/ajax/usuario.php(22): json_decode()
+#1 {main}
+  thrown in /home/aqupecom/public_html/src/ajax/usuario.php on line 22
+[28-May-2023 23:34:10 UTC] PHP Fatal error:  Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/aqupecom/public_html/src/ajax/usuario.php:22
+Stack trace:
+#0 /home/aqupecom/public_html/src/ajax/usuario.php(22): json_decode()
+#1 {main}
+  thrown in /home/aqupecom/public_html/src/ajax/usuario.php on line 22
+[28-May-2023 23:34:29 UTC] PHP Fatal error:  Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/aqupecom/public_html/src/ajax/usuario.php:22
+Stack trace:
+#0 /home/aqupecom/public_html/src/ajax/usuario.php(22): json_decode()
+#1 {main}
+  thrown in /home/aqupecom/public_html/src/ajax/usuario.php on line 22
+[28-May-2023 23:34:33 UTC] PHP Fatal error:  Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/aqupecom/public_html/src/ajax/usuario.php:22
+Stack trace:
+#0 /home/aqupecom/public_html/src/ajax/usuario.php(22): json_decode()
+#1 {main}
+  thrown in /home/aqupecom/public_html/src/ajax/usuario.php on line 22
+[28-May-2023 23:34:34 UTC] PHP Fatal error:  Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/aqupecom/public_html/src/ajax/usuario.php:22
+Stack trace:
+#0 /home/aqupecom/public_html/src/ajax/usuario.php(22): json_decode()
+#1 {main}
+  thrown in /home/aqupecom/public_html/src/ajax/usuario.php on line 22
+[05-Jan-2026 15:17:00 UTC] PHP Warning:  Undefined array key 0 in /home/aqupecom/public_html/src/ajax/costoEnvio.php on line 26
+[05-Jan-2026 15:17:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/costoEnvio.php on line 26
+[05-Jan-2026 15:17:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/costoEnvio.php on line 26
+[05-Jan-2026 15:17:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/costoEnvio.php on line 26
+[05-Jan-2026 15:17:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/costoEnvio.php on line 26
+[05-Jan-2026 15:17:00 UTC] PHP Warning:  Undefined variable $responseJ in /home/aqupecom/public_html/src/ajax/costoEnvio.php on line 53
+[05-Jan-2026 15:17:00 UTC] PHP Warning:  Undefined array key 0 in /home/aqupecom/public_html/src/ajax/costoEnvio.php on line 26
+[05-Jan-2026 15:17:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/costoEnvio.php on line 26
+[05-Jan-2026 15:17:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/costoEnvio.php on line 26
+[05-Jan-2026 15:17:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/costoEnvio.php on line 26
+[05-Jan-2026 15:17:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/costoEnvio.php on line 26
+[05-Jan-2026 15:17:00 UTC] PHP Warning:  Undefined variable $responseJ in /home/aqupecom/public_html/src/ajax/costoEnvio.php on line 53
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  file_get_contents(https://api.aqupe.com/v1/pedidos/pedidoTemp/405): Failed to open stream: HTTP request failed! HTTP/1.1 508 Loop Detected
+ in /home/aqupecom/public_html/src/ajax/carrito.php on line 18
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/carrito.php on line 19
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/carrito.php on line 27
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/carrito.php on line 28
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/carrito.php on line 28
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/carrito.php on line 34
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/carrito.php on line 34
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  file_get_contents(https://api.aqupe.com/v1/pedidos/pedidoTemp/405): Failed to open stream: HTTP request failed! HTTP/1.1 508 Loop Detected
+ in /home/aqupecom/public_html/src/ajax/carrito.php on line 18
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/carrito.php on line 19
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/carrito.php on line 27
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/carrito.php on line 28
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/carrito.php on line 28
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/carrito.php on line 34
+[05-Jan-2026 15:21:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/src/ajax/carrito.php on line 34

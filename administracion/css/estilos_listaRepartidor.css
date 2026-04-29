@@ -1,0 +1,54 @@
+.TituloCabecera{
+    text-align:center; 
+    opacity: 0.7;
+    font-weight: bold;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.custom-file-upload {
+    cursor: pointer;
+}
+
+/*Modificar estilo de bootstrap para alinear al centro*/
+.table td, .table th {
+    vertical-align: middle !important;
+}
+
+label:hover{
+    color: rgb(44, 133, 218);
+}
+
+.ui-datepicker{
+    width: 100% !important;
+}
+
+div.header{
+    text-align: center;
+}
+
+div.content{
+    text-align: center;
+}
+
+.btnMovil:hover{
+    color: rgb(44, 133, 218);
+}
+
+.rotulo{
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+div#modalImagen{
+    line-height: 0 !important;
+    padding: 0% !important;
+}
+
+/*APlicar salto de linea al POPup*/
+.popup{
+    white-space: pre-line ;
+}
+

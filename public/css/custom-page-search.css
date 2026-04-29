@@ -1,0 +1,82 @@
+@media screen and (min-width: 240px) {
+
+    /*STYLE ALL ___________________________________*/
+    .search {
+        background-color: white;
+        padding: 35px 0;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin: 50px 0;
+        max-width: none;
+    }
+
+    h1 {
+        font-family: 'Nunito', sans-serif !important;
+        font-weight: 900;
+    }
+
+    .search .container {
+        max-width: 1800px;
+        width: 100%;
+    }
+
+    .search .wrapper {
+        padding: 0 40px;
+    }
+
+    .resultadoItems {
+        width: 100%;
+    }
+
+    .resultadoItems .listItems {
+        width: 100% !important;
+        background-color: #fff;
+        border-radius: 0.3rem;
+        margin: 0 auto !important;
+        min-height: 25rem !important;
+    }
+
+    .resultadoAfiliados {
+        width: 100%;
+    }
+
+    .resultadoAfiliados .listaAfiliados {
+        width: 100%;
+        background-color: #fff;
+        border-radius: 0.2rem;
+        padding: 1rem;
+    }
+
+    /*.listItems{width:100%; background-color: #fff; border-radius: 0.3rem; }*/
+    .card {
+        width: 13.5rem !important;
+    }
+
+    .card .image {
+        width: 100%;
+        height: 10rem;
+    }
+
+    .card .header {
+        font-size: 0.8rem !important;
+    }
+
+    .card .content {
+        padding: .5rem !important;
+    }
+
+    .card .extra {
+        padding-top: 0px !important;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .card {
+        margin: 1rem 1rem !important;
+    }
+
+    .listItems {
+        padding: 3rem;
+    }
+}

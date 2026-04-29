@@ -1,0 +1,149 @@
+[03-Feb-2022 03:36:40 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 03:36:40 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 03:58:48 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 03:58:48 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:06:37 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:06:37 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:14:49 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:14:49 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:20:29 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:20:29 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:24:34 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:24:34 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:26:35 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:26:35 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:34:15 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:34:15 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:36:07 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:36:07 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 4
+[03-Feb-2022 04:41:25 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 7
+[03-Feb-2022 04:41:25 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 7
+[03-Feb-2022 04:43:56 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 7
+[03-Feb-2022 04:43:56 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 7
+[03-Feb-2022 04:44:53 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 7
+[03-Feb-2022 04:44:53 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 7
+[03-Feb-2022 04:47:13 UTC] PHP Warning:  include(../config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 7
+[03-Feb-2022 04:47:13 UTC] PHP Warning:  include(): Failed opening '../config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/administracion/ajax/pedidos.php on line 7
+[21-Apr-2022 00:03:18 UTC] PHP Warning:  Undefined array key "idAfiliado" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 28
+[21-Apr-2022 00:03:18 UTC] PHP Warning:  Undefined array key "ruc" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 28
+[21-Apr-2022 00:03:18 UTC] PHP Warning:  Undefined array key "razonSocial" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 28
+[21-Apr-2022 00:03:18 UTC] PHP Warning:  Undefined array key "nombreComercial" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 28
+[21-Apr-2022 00:03:18 UTC] PHP Warning:  Undefined array key "horarioApertura" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 28
+[21-Apr-2022 00:03:18 UTC] PHP Warning:  Undefined array key "horarioCierre" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 28
+[21-Apr-2022 00:03:18 UTC] PHP Warning:  Undefined array key "telefono" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 28
+[21-Apr-2022 00:03:18 UTC] PHP Warning:  Undefined array key "telefono2" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 28
+[21-Apr-2022 00:03:18 UTC] PHP Warning:  Undefined array key "banco" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 28
+[21-Apr-2022 00:03:18 UTC] PHP Warning:  Undefined array key "cuenta" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 28
+[21-Apr-2022 00:18:09 UTC] PHP Warning:  Undefined array key "cuenta" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 12
+[21-Apr-2022 01:16:27 UTC] PHP Warning:  Undefined array key "cuenta" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 12
+[21-Apr-2022 01:18:49 UTC] PHP Warning:  Undefined array key "cuenta" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 12
+[02-May-2022 16:11:15 UTC] PHP Warning:  Undefined array key "extension" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 30
+[02-May-2022 16:12:27 UTC] PHP Warning:  Undefined array key "extension" in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 30
+[13-May-2022 16:55:31 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/ajax/items.php on line 32
+[13-May-2022 16:56:28 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/ajax/items.php on line 32
+[13-May-2022 17:15:02 UTC] PHP Warning:  Undefined variable $item in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 17:15:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 17:15:02 UTC] PHP Warning:  Undefined variable $item in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 17:15:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 17:15:02 UTC] PHP Warning:  Undefined variable $item in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 17:15:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 17:15:02 UTC] PHP Warning:  Undefined variable $item in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 17:15:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 17:15:02 UTC] PHP Warning:  Undefined variable $item in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 17:15:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 17:15:02 UTC] PHP Warning:  Undefined variable $item in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 17:15:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 21:05:15 UTC] PHP Parse error:  syntax error, unexpected identifier "error" in /home/aqupecom/public_html/administracion/ajax/items.php on line 51
+[13-May-2022 22:57:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 17
+[13-May-2022 22:57:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 22:57:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 22:57:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 20
+[13-May-2022 22:57:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 21
+[13-May-2022 22:57:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 22
+[13-May-2022 22:57:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 23
+[13-May-2022 22:57:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 24
+[13-May-2022 22:57:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 25
+[13-May-2022 22:57:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 17
+[13-May-2022 22:57:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 22:57:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 22:57:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 20
+[13-May-2022 22:57:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 21
+[13-May-2022 22:57:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 22
+[13-May-2022 22:57:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 23
+[13-May-2022 22:57:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 24
+[13-May-2022 22:57:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 25
+[13-May-2022 22:58:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 17
+[13-May-2022 22:58:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 22:58:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 22:58:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 20
+[13-May-2022 22:58:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 21
+[13-May-2022 22:58:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 22
+[13-May-2022 22:58:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 23
+[13-May-2022 22:58:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 24
+[13-May-2022 22:58:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 25
+[13-May-2022 22:59:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 17
+[13-May-2022 22:59:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 22:59:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 22:59:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 20
+[13-May-2022 22:59:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 21
+[13-May-2022 22:59:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 22
+[13-May-2022 22:59:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 23
+[13-May-2022 22:59:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 24
+[13-May-2022 22:59:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 25
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 17
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 20
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 21
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 22
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 23
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 24
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 25
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 17
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 18
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 20
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 21
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 22
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 23
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 24
+[13-May-2022 22:59:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 25
+[14-May-2022 00:46:27 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 46
+[14-May-2022 00:48:57 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 46
+[14-May-2022 00:49:42 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/items.php on line 46
+[14-May-2022 00:51:47 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/items.php on line 47
+[11-Aug-2022 22:44:34 UTC] PHP Warning:  Undefined variable $_SESSION in /home/aqupecom/public_html/administracion/ajax/adicionales.php on line 8
+[11-Aug-2022 22:44:34 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/adicionales.php on line 8
+[11-Aug-2022 22:44:43 UTC] PHP Warning:  Undefined variable $_SESSION in /home/aqupecom/public_html/administracion/ajax/adicionales.php on line 8
+[11-Aug-2022 22:44:43 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/adicionales.php on line 8
+[11-Aug-2022 22:46:23 UTC] PHP Warning:  Undefined variable $_SESSION in /home/aqupecom/public_html/administracion/ajax/adicionales.php on line 11
+[11-Aug-2022 22:46:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/adicionales.php on line 11
+[11-Aug-2022 22:47:05 UTC] PHP Warning:  Undefined variable $_SESSION in /home/aqupecom/public_html/administracion/ajax/adicionales.php on line 11
+[11-Aug-2022 22:47:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/aqupecom/public_html/administracion/ajax/adicionales.php on line 11
+[11-Aug-2022 22:48:16 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/adicionales.php on line 23
+[12-Aug-2022 03:07:04 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/adicionales.php on line 25
+[01-Nov-2022 22:26:50 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 40
+[01-Nov-2022 22:29:17 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 40
+[01-Nov-2022 22:33:20 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 40
+[01-Nov-2022 22:34:57 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 40
+[01-Nov-2022 22:36:40 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 40
+[01-Nov-2022 22:53:04 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[01-Nov-2022 22:53:47 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[01-Nov-2022 22:55:35 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[01-Nov-2022 22:56:34 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[01-Nov-2022 22:56:40 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[02-Nov-2022 15:54:14 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[02-Nov-2022 15:54:49 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[02-Nov-2022 16:07:02 UTC] PHP Warning:  Undefined variable $header in /home/aqupecom/public_html/administracion/class/curl.php on line 97
+[16-Nov-2022 21:46:12 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 56
+[16-Nov-2022 21:46:47 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 56
+[16-Nov-2022 21:52:41 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 56
+[16-Nov-2022 21:53:20 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 56
+[16-Nov-2022 22:08:58 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 40
+[16-Nov-2022 22:15:30 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 40
+[17-Nov-2022 00:35:31 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 56
+[17-Nov-2022 00:41:22 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 56
+[17-Nov-2022 12:59:54 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 40
+[17-Nov-2022 13:00:05 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 40
+[25-Nov-2022 16:22:31 UTC] PHP Warning:  Array to string conversion in /home/aqupecom/public_html/administracion/ajax/afiliados.php on line 56
+[18-Apr-2023 20:37:19 UTC] PHP Warning:  Undefined array key "adminToken" in /home/aqupecom/public_html/administracion/ajax/adicionales.php on line 13

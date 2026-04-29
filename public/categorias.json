@@ -1,0 +1,271 @@
+[{
+	"idCategoria": "1",
+	"categoria": "COMIDAS",
+	"descripcion": "",
+	"img": "comida.jpg",
+	"proveedores": [{
+		"idProveedor": "1",
+		"nombreComercial": "PIZZERIAS PRESTO",
+		"horarioApertura": "10:00 am",
+		"horarioCierre": "10:00 pm",
+		"idCategoria": "1",
+		"calificacion": "4",
+		"img": "presto.png",
+		"coordenadas": "-16.39991814085703,-71.52112651829417"
+	}, {
+		"idProveedor": "2",
+		"nombreComercial": "COMIDA ITALIANA NAPOLI",
+		"horarioApertura": "11:00 am",
+		"horarioCierre": "10:00 pm",
+		"idCategoria": "1",
+		"calificacion": "4",
+		"img": "platos-tradicionales-de-la-comida-italiana-cocina-103469417.jpg",
+		"coordenadas": "-16.384952, -71.546304"
+	}, {
+		"idProveedor": "17",
+		"nombreComercial": "BROSTERIA D,LICIAS",
+		"horarioApertura": null,
+		"horarioCierre": null,
+		"idCategoria": "1",
+		"calificacion": null,
+		"img": "Brosteria D,licias.jpg",
+		"coordenadas": "-16.40003861862232,-71.50535984560551"
+	}, {
+		"idProveedor": "39",
+		"nombreComercial": "EL BRASERO",
+		"horarioApertura": "09:00 am",
+		"horarioCierre": "11:00 pm",
+		"idCategoria": "1",
+		"calificacion": null,
+		"img": "el brasero.jpg",
+		"coordenadas": "-16.406535678963643,-71.54057697873792"
+	}, {
+		"idProveedor": "42",
+		"nombreComercial": "LA CUCHARITA",
+		"horarioApertura": "09:00 am",
+		"horarioCierre": "08:00 pm",
+		"idCategoria": "1",
+		"calificacion": null,
+		"img": "LA CUCHARITA aqupe logo.png",
+		"coordenadas": "-16.39796013261216,-71.50654567459739"
+	}]
+}, {
+	"idCategoria": "2",
+	"categoria": "REPOSTERIA",
+	"descripcion": "",
+	"img": "pexels-arun-thomas-8211309 (1).jpg",
+	"proveedores": [{
+		"idProveedor": "18",
+		"nombreComercial": "OH TORTAS",
+		"horarioApertura": null,
+		"horarioCierre": null,
+		"idCategoria": "2",
+		"calificacion": null,
+		"img": "oh tortas.jpg",
+		"coordenadas": "-16.39991814085703,-71.52112651829417"
+	}, {
+		"idProveedor": "57",
+		"nombreComercial": "CHERRY",
+		"horarioApertura": "01:00 pm",
+		"horarioCierre": "08:30 pm",
+		"idCategoria": "2",
+		"calificacion": null,
+		"img": "cherry.png",
+		"coordenadas": "-16.402591206397936,-71.53780717615778"
+	}, {
+		"idProveedor": "58",
+		"nombreComercial": "D\u00b4OSCAR",
+		"horarioApertura": "02:00 am",
+		"horarioCierre": "08:00 pm",
+		"idCategoria": "2",
+		"calificacion": null,
+		"img": "D\u00b4oscar.jpg",
+		"coordenadas": "-16.401132362254817,-71.5360261893719"
+	}, {
+		"idProveedor": "59",
+		"nombreComercial": "LUCCIANO",
+		"horarioApertura": "10:00 am",
+		"horarioCierre": "08:00 pm",
+		"idCategoria": "2",
+		"calificacion": null,
+		"img": "lucciano.png",
+		"coordenadas": "-16.40103821837381,-71.53556923864846"
+	}, {
+		"idProveedor": "60",
+		"nombreComercial": "LAS AMERICAS",
+		"horarioApertura": "10:00 am",
+		"horarioCierre": "09:00 pm",
+		"idCategoria": "2",
+		"calificacion": null,
+		"img": "las americas.jpg",
+		"coordenadas": "-16.401716835012028,-71.536546580743"
+	}]
+}, {
+	"idCategoria": "5",
+	"categoria": "MARKET",
+	"descripcion": "todo lo que necesitas a tu alcance",
+	"img": "verduras.jpg",
+	"proveedores": [{
+		"idProveedor": "45",
+		"nombreComercial": "MIMARKET",
+		"horarioApertura": "09:30 am",
+		"horarioCierre": "10:00 pm",
+		"idCategoria": "5",
+		"calificacion": null,
+		"img": "MIMARKET aqupe logo.jpg",
+		"coordenadas": "-16.412400270355857,-71.52834494652055"
+	}, {
+		"idProveedor": "46",
+		"nombreComercial": "LAS TORRES",
+		"horarioApertura": "08:00 am",
+		"horarioCierre": "09:30 pm",
+		"idCategoria": "5",
+		"calificacion": null,
+		"img": "LAS TORRES aqupe logo.png",
+		"coordenadas": "-16.409217959666314,-71.53329301838572"
+	}, {
+		"idProveedor": "51",
+		"nombreComercial": "ECONOMAX",
+		"horarioApertura": "08:00 am",
+		"horarioCierre": "09:00 pm",
+		"idCategoria": "5",
+		"calificacion": null,
+		"img": "economax.png",
+		"coordenadas": "-16.40849107202082,-71.538206825301"
+	}, {
+		"idProveedor": "54",
+		"nombreComercial": "DUNA MARKET",
+		"horarioApertura": "10:00 am",
+		"horarioCierre": "09:00 pm",
+		"idCategoria": "5",
+		"calificacion": null,
+		"img": "duna market.jpg",
+		"coordenadas": "-16.408052069664265,-71.53373122215271"
+	}, {
+		"idProveedor": "55",
+		"nombreComercial": "BODEGON21",
+		"horarioApertura": "10:00 am",
+		"horarioCierre": "09:00 pm",
+		"idCategoria": "5",
+		"calificacion": null,
+		"img": "bodegon21.jpg",
+		"coordenadas": "-16.40741106556575,-71.5334324932545"
+	}, {
+		"idProveedor": "56",
+		"nombreComercial": "KOSTO",
+		"horarioApertura": "10:30 am",
+		"horarioCierre": "08:00 pm",
+		"idCategoria": "5",
+		"calificacion": null,
+		"img": "kosto.jpg",
+		"coordenadas": "-16.411697396682662,-71.53970873222038"
+	}]
+}, {
+	"idCategoria": "9",
+	"categoria": "FLORES Y REGALOS",
+	"descripcion": "es un d\u00eda \u00fanico escoge algo especial",
+	"img": "flores y regalos.jpg",
+	"proveedores": [{
+		"idProveedor": "47",
+		"nombreComercial": "EL TOQUE",
+		"horarioApertura": "11:00 am",
+		"horarioCierre": "08:30 pm",
+		"idCategoria": "9",
+		"calificacion": null,
+		"img": "el toque.jpeg",
+		"coordenadas": "-16.402814888790132,-71.54181422164784"
+	}, {
+		"idProveedor": "48",
+		"nombreComercial": "FLORS FLORISTERIA",
+		"horarioApertura": "10:00 am",
+		"horarioCierre": "09:00 pm",
+		"idCategoria": "9",
+		"calificacion": null,
+		"img": "flors floristeria.jpg",
+		"coordenadas": "-16.39713731402647,-71.5344468898282"
+	}, {
+		"idProveedor": "49",
+		"nombreComercial": "MAS QUE FLORES",
+		"horarioApertura": "11:00 am",
+		"horarioCierre": "06:30 pm",
+		"idCategoria": "9",
+		"calificacion": null,
+		"img": "mas que flores.gif",
+		"coordenadas": "-16.396902630807425,-71.53407931997907"
+	}, {
+		"idProveedor": "50",
+		"nombreComercial": "DREGALO",
+		"horarioApertura": "08:30 am",
+		"horarioCierre": "06:00 pm",
+		"idCategoria": "9",
+		"calificacion": null,
+		"img": "dregalo.jpg",
+		"coordenadas": "-16.396114745360116,-71.5314814198885"
+	}]
+}, {
+	"idCategoria": "10",
+	"categoria": "FARMACIA",
+	"descripcion": "",
+	"img": "farmacia.jpg",
+	"proveedores": [{
+		"idProveedor": "61",
+		"nombreComercial": "BOTICAS PERU",
+		"horarioApertura": "10:00 am",
+		"horarioCierre": "08:00 pm",
+		"idCategoria": "10",
+		"calificacion": null,
+		"img": "BOTICAS PERU aqupe logo.png",
+		"coordenadas": "-16.39313968489363,-71.52282560928097"
+	}, {
+		"idProveedor": "62",
+		"nombreComercial": "BOTICAS Y SALUD",
+		"horarioApertura": "10:00 am",
+		"horarioCierre": "08:30 pm",
+		"idCategoria": "10",
+		"calificacion": null,
+		"img": "boticas y salud.jpg",
+		"coordenadas": "-16.396366430026024,-71.5188285227266"
+	}]
+}, {
+	"idCategoria": "22",
+	"categoria": "LICORES",
+	"descripcion": "lo mejor del valle",
+	"img": "licores.jpg",
+	"proveedores": [{
+		"idProveedor": "25",
+		"nombreComercial": "YECO",
+		"horarioApertura": null,
+		"horarioCierre": null,
+		"idCategoria": "22",
+		"calificacion": null,
+		"img": "YECO.png",
+		"coordenadas": "-16.39113176707828,-71.54309917454417"
+	}, {
+		"idProveedor": "40",
+		"nombreComercial": "CARDUVERTA",
+		"horarioApertura": "08:00 am",
+		"horarioCierre": "10:00 pm",
+		"idCategoria": "22",
+		"calificacion": null,
+		"img": "CARDUVERTA aqupe logo.jpg",
+		"coordenadas": "-16.412525444536364,-71.53061080937083"
+	}, {
+		"idProveedor": "41",
+		"nombreComercial": "CARDUVERTA",
+		"horarioApertura": "08:00 am",
+		"horarioCierre": "08:00 pm",
+		"idCategoria": "22",
+		"calificacion": null,
+		"img": "carduverta.jpg",
+		"coordenadas": "-16.412525444536364,-71.53061080937083"
+	}, {
+		"idProveedor": "44",
+		"nombreComercial": "DESTAPALA",
+		"horarioApertura": "06:00 pm",
+		"horarioCierre": "11:00 pm",
+		"idCategoria": "22",
+		"calificacion": null,
+		"img": "destapala.jpg",
+		"coordenadas": "-16.37254273647843,-71.51859354310739"
+	}]
+}]

@@ -1,0 +1,52 @@
+[13-Apr-2022 23:46:48 UTC] PHP Warning:  include(config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 12
+[13-Apr-2022 23:46:48 UTC] PHP Warning:  include(): Failed opening 'config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 12
+[13-Apr-2022 23:46:48 UTC] PHP Warning:  include(src/class/image.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 13
+[13-Apr-2022 23:46:48 UTC] PHP Warning:  include(): Failed opening 'src/class/image.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 13
+[13-Apr-2022 23:46:48 UTC] PHP Warning:  include(src/class/mailer.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 14
+[13-Apr-2022 23:46:48 UTC] PHP Warning:  include(): Failed opening 'src/class/mailer.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 14
+[13-Apr-2022 23:46:48 UTC] PHP Warning:  include(src/class/curl.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 15
+[13-Apr-2022 23:46:48 UTC] PHP Warning:  include(): Failed opening 'src/class/curl.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 15
+[13-Apr-2022 23:46:48 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "PATHAPI" in /home/aqupecom/public_html/registrarse/index.php:32
+Stack trace:
+#0 /home/aqupecom/public_html/registrarse/index.php(32): constant()
+#1 {main}
+  thrown in /home/aqupecom/public_html/registrarse/index.php on line 32
+[13-Apr-2022 23:47:14 UTC] PHP Warning:  include(config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 12
+[13-Apr-2022 23:47:14 UTC] PHP Warning:  include(): Failed opening 'config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 12
+[13-Apr-2022 23:47:14 UTC] PHP Warning:  include(src/class/image.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 13
+[13-Apr-2022 23:47:14 UTC] PHP Warning:  include(): Failed opening 'src/class/image.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 13
+[13-Apr-2022 23:47:14 UTC] PHP Warning:  include(src/class/mailer.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 14
+[13-Apr-2022 23:47:14 UTC] PHP Warning:  include(): Failed opening 'src/class/mailer.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 14
+[13-Apr-2022 23:47:14 UTC] PHP Warning:  include(src/class/curl.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 15
+[13-Apr-2022 23:47:14 UTC] PHP Warning:  include(): Failed opening 'src/class/curl.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 15
+[13-Apr-2022 23:47:14 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "PATHAPI" in /home/aqupecom/public_html/registrarse/index.php:32
+Stack trace:
+#0 /home/aqupecom/public_html/registrarse/index.php(32): constant()
+#1 {main}
+  thrown in /home/aqupecom/public_html/registrarse/index.php on line 32
+[13-Apr-2022 23:47:15 UTC] PHP Warning:  include(config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 12
+[13-Apr-2022 23:47:15 UTC] PHP Warning:  include(): Failed opening 'config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 12
+[13-Apr-2022 23:47:15 UTC] PHP Warning:  include(src/class/image.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 13
+[13-Apr-2022 23:47:15 UTC] PHP Warning:  include(): Failed opening 'src/class/image.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 13
+[13-Apr-2022 23:47:15 UTC] PHP Warning:  include(src/class/mailer.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 14
+[13-Apr-2022 23:47:15 UTC] PHP Warning:  include(): Failed opening 'src/class/mailer.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 14
+[13-Apr-2022 23:47:15 UTC] PHP Warning:  include(src/class/curl.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 15
+[13-Apr-2022 23:47:15 UTC] PHP Warning:  include(): Failed opening 'src/class/curl.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 15
+[13-Apr-2022 23:47:15 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "PATHAPI" in /home/aqupecom/public_html/registrarse/index.php:32
+Stack trace:
+#0 /home/aqupecom/public_html/registrarse/index.php(32): constant()
+#1 {main}
+  thrown in /home/aqupecom/public_html/registrarse/index.php on line 32
+[13-Apr-2022 23:58:22 UTC] PHP Warning:  include(config/setting.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 12
+[13-Apr-2022 23:58:22 UTC] PHP Warning:  include(): Failed opening 'config/setting.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 12
+[13-Apr-2022 23:58:22 UTC] PHP Warning:  include(src/class/image.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 13
+[13-Apr-2022 23:58:22 UTC] PHP Warning:  include(): Failed opening 'src/class/image.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 13
+[13-Apr-2022 23:58:22 UTC] PHP Warning:  include(src/class/mailer.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 14
+[13-Apr-2022 23:58:22 UTC] PHP Warning:  include(): Failed opening 'src/class/mailer.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 14
+[13-Apr-2022 23:58:22 UTC] PHP Warning:  include(src/class/curl.php): Failed to open stream: No such file or directory in /home/aqupecom/public_html/registrarse/index.php on line 15
+[13-Apr-2022 23:58:22 UTC] PHP Warning:  include(): Failed opening 'src/class/curl.php' for inclusion (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/aqupecom/public_html/registrarse/index.php on line 15
+[13-Apr-2022 23:58:22 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "PATHAPI" in /home/aqupecom/public_html/registrarse/index.php:32
+Stack trace:
+#0 /home/aqupecom/public_html/registrarse/index.php(32): constant()
+#1 {main}
+  thrown in /home/aqupecom/public_html/registrarse/index.php on line 32
